@@ -1,12 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10141e">
     <title>Narrow Chess</title>
+    <link rel="stylesheet" href="/src/styles/App.css">
+    <script type="module" src="/src/client.js"></script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <header></header>
+    <main>
+      <section class="table" aria-label="Chess table">
+        <div id="top" class="player"></div>
+        <div id="board" role="group" aria-label="Chessboard"></div>
+        <div id="bottom" class="player"></div>
+      </section>
+      <section id="panel" aria-label="Game controls"></section>
+    </main>
+    <dialog aria-labelledby="heading"></dialog>
+    <div id="notice" role="status"></div>
+    <noscript>Enable JavaScript to play Narrow Chess.</noscript>
   </body>
 </html>
